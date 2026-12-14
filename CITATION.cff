@@ -1,0 +1,86 @@
+cff-version: 1.2.0
+message: "Si utiliza este software, cítelo con los metadatos de este archivo."
+type: software
+title: "RTWave_SHM: simulación de la propagación de ondas elásticas guiadas en placas delgadas mediante trazado de rayos"
+abstract: >-
+  RTWave_SHM simula la propagación de ondas elásticas guiadas (modos de Lamb
+  S0 y A0) en placas delgadas mediante trazado de rayos, para el diseño y la
+  evaluación de sistemas de monitorización de la salud estructural (SHM) con
+  transductores piezoeléctricos. El modelo tiene en cuenta la dispersión, la
+  anisotropía, el amortiguamiento y la reflexión, refracción y conversión de
+  modo en los contornos, y obtiene las señales temporales en los sensores.
+authors:
+  - family-names: "Sánchez Iglesias"
+    given-names: "Fernando"
+    affiliation: "Universidad Politécnica de Madrid"
+    orcid: "https://orcid.org/0000-0001-7364-1691"
+  - family-names: "del Río Velilla"
+    given-names: "Daniel"
+    affiliation: "Universidad Politécnica de Madrid"
+    orcid: "https://orcid.org/0000-0002-5999-157X"
+version: "2.0.1"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/FSanchezIglesias/RTWave_SHM"
+keywords:
+  - structural health monitoring
+  - guided waves
+  - Lamb waves
+  - ray tracing
+  - wave propagation
+  - piezoelectric transducers
+  - composite structures
+references:
+  - type: article
+    title: "Evaluating Structural Details' Influence on Elastic Wave Propagation for Composite Structures via Ray Tracing"
+    authors:
+      - family-names: "Sánchez Iglesias"
+        given-names: "Fernando"
+      - family-names: "Fernández López"
+        given-names: "Antonio"
+    journal: "Sensors"
+    volume: 23
+    issue: "16"
+    start: 7220
+    year: 2023
+    doi: "10.3390/s23167220"
+  - type: conference-paper
+    title: "Ray Tracing Methodology for Elastic Wave Propagation Improve Simulation Applied to Aeronautic Composite Structures"
+    authors:
+      - family-names: "Sánchez Iglesias"
+        given-names: "Fernando"
+      - family-names: "Fernández López"
+        given-names: "Antonio"
+      - family-names: "Güemes Gordo"
+        given-names: "Alfredo"
+    collection-title: "Structural Health Monitoring 2023"
+    year: 2023
+    doi: "10.12783/shm2023/36953"
+  - type: article
+    title: "Validation of a ray-tracing-based guided Lamb wave propagation methodology in aerostructures"
+    authors:
+      - family-names: "Sánchez Iglesias"
+        given-names: "Fernando"
+      - family-names: "García Serrano"
+        given-names: "Andrés"
+      - family-names: "Pedraza Rodríguez"
+        given-names: "Andrés"
+      - family-names: "Fernández López"
+        given-names: "Antonio"
+    journal: "Structural Health Monitoring"
+    volume: 24
+    issue: "2"
+    start: 1043
+    end: 1059
+    year: 2025
+    doi: "10.1177/14759217241249056"
+  - type: thesis
+    title: "Development of elastic wave propagation techniques for Structural Health Monitoring"
+    authors:
+      - family-names: "Sánchez Iglesias"
+        given-names: "Fernando"
+    thesis-type: "Tesis doctoral"
+    institution:
+      name: "Universidad Politécnica de Madrid"
+    year: 2025
+    url: "https://oa.upm.es/88801/"

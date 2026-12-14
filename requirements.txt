@@ -1,1 +1,11 @@
-numpy~=2.0.1
+# Dependencias de RTWave_SHM
+numpy>=2.0
+scipy>=1.13
+numba>=0.60
+h5py>=3.11
+tqdm>=4.60
+matplotlib>=3.9
+
+# Opcionales (descomentar si se necesitan):
+# names     # nombre aleatorio para los sensores creados sin el argumento `name`
+# pandas    # Map2D.save_signals(..., use_pandas=True)
